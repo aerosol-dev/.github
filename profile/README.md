@@ -6,7 +6,7 @@
 
 **steno** is local speech-to-text for dictation and meetings. Press a hotkey, speak, and the text lands in the window you were typing into. The model runs on your machine, so it works offline. Linux first, Windows 11 in beta.
 
-**autoschool** is a study workspace. Recordings and transcripts become notes and deadlines for each session, organized by course and semester. steno is taking over its desktop app.
+**autoschool** is a study workspace. Recordings and transcripts become notes and deadlines for each session, organized by course and semester. steno integrates with it to capture lectures or anything else you want to keep.
 
 ## Repositories
 
