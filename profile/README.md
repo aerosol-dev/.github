@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile/aerosol.png" width="72" height="72" alt="Aerosol">
+  <img src="aerosol.png" width="72" height="72" alt="Aerosol">
   <h1>Aerosol</h1>
   <p>Local-first tools for speech and study.</p>
 </div>
